@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-community-event-ledger",
+  "iv": "dlB1LUiqk3tlpN17",
+  "authTag": "JR0Ib6H0VEfXzKysxTqq7Q",
+  "ciphertext": "rYrZghkFZyglcy1xlmvjJiA3TAuK7rfXIVTskNYeGrUwzrHqzZj25GN14ILasXyKkJMBdYdumYqwzmvE8sv90g4bWStOQ1mDbpmEcrBfAu8vjK_GKtdVhVQDaH0eaORWR_ftyqf6_x3PFDbbozRG3BPhhqNDhkUEtLpKmfJbV7JF3_w7Epp5E6q14qm2_CfRg3sHHfb902C5ubHSjeKLeajrtGMevD0ieHuv4-2AY4bFT1jRM0XSTEpRynnKU-04q8i8FAvRs1ee_yFZjR-9j2CWgdjlPysX2g79jLFEETEAHxw03wQrafhw0PZXd5oklGvWOKRyQoK1ewU45NsyQKQNjpd9bHOUIQN7_3ncp_6LHCo4wigKfZE7DNxhwqKPgCpYhvCkBpg1GQHdONgE7yZDJzdFzfBXn3wrjiSGUfv_BzTrMjbS81GUN2LkVU8S3sOijCr684Q5-_vWAbZS2LIrHKxsDFvdhHPsajeB_SQMI6S9BQPIiqVc54IuE1xQHDnLakxYbp1NcVFuockUNFsbCnBo9ikn4U5PGW5PKZzZPBeQQ4y-ZUYBmuVz4kfDOJ7R5yZCvAzFXFaUWr7DfC3Km7xhiXL-s91rX6ZK5cOmjQUtgDVEWBukW-VaMlfghSZ0UWlXNl6btGZg74JPizgpJ0_ESE35MMFrQjHM19DhXG6emvr7F3g9P0DK8szWpL2RU7GH8Hy-yAFOM1jNgATxcjlnKAnRgejGUrKwYvy-D04NvgYBXXRCQrAhsJVNig2gmw",
+  "encryptedAt": "2026-12-11T05:37:04.721Z"
+}
